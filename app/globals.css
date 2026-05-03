@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 224 40% 7%;
+  --foreground: 210 40% 98%;
+  --primary: 191 91% 50%;
+  --primary-foreground: 222 47% 11%;
+  --border: 217 33% 20%;
+  --input: 217 33% 20%;
+  --ring: 191 91% 50%;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+  background-image: radial-gradient(circle at 20% 20%, rgba(14,165,233,0.12), transparent 30%), radial-gradient(circle at 80% 0%, rgba(168,85,247,0.14), transparent 35%);
+}
+
+.glass-card {
+  @apply border border-slate-800/80 bg-slate-900/50 backdrop-blur-xl rounded-2xl shadow-glass;
+}
